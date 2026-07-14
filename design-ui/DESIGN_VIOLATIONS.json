@@ -1,0 +1,179 @@
+{
+  "must": [
+    {
+      "rule": "D-R002",
+      "severity": "MUST",
+      "file": "app/globals.css",
+      "line": 1,
+      "message": "CSS missing design token prefixes (--forge-, --color-, --font-, etc.)",
+      "principle": "Design token system"
+    },
+    {
+      "rule": "D-R012",
+      "severity": "MUST",
+      "file": "index.html",
+      "line": 1,
+      "message": "Missing data-forge-theme on <html> — every app must use a vertical color theme",
+      "principle": "Vertical theme — not one blue template"
+    },
+    {
+      "rule": "D-R019",
+      "severity": "MUST",
+      "file": "index.html",
+      "line": 0,
+      "message": "Missing outcome identity layer — link forge-identity.css or forge-bespoke markers (shared chrome alone is not elite)",
+      "principle": "Outcome identity layer (anti-generic)"
+    },
+    {
+      "rule": "D-R013",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing data-forge-shell on <html>"
+    },
+    {
+      "rule": "D-R016",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing data-forge-font on <html>"
+    },
+    {
+      "rule": "D-R017",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing forge-identity.css link"
+    },
+    {
+      "rule": "D-R013",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing forge-layout-shells.css link"
+    },
+    {
+      "rule": "D-R015",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing signature element class \"forge-signature--ticker-strip\""
+    },
+    {
+      "rule": "D-R018",
+      "severity": "MUST",
+      "file": "portfolio",
+      "message": "Fingerprint collision with ml-experiment-tracker"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Layout shell declared on <html>: matched 0, need ≥1",
+      "checkId": "identity-shell"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Font pair declared on <html>: matched 0, need ≥1",
+      "checkId": "identity-font"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Theme declared on <html>: matched 0, need ≥1",
+      "checkId": "identity-theme"
+    },
+    {
+      "rule": "D-E010",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Theme CSS linked: missing link to forge-design-themes.css",
+      "checkId": "link-themes"
+    },
+    {
+      "rule": "D-E010",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Font pair CSS linked: missing link to forge-font-pairs.css",
+      "checkId": "link-font-pairs"
+    },
+    {
+      "rule": "D-E010",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Layout shell CSS linked: missing link to forge-layout-shells.css",
+      "checkId": "link-layout-shells"
+    },
+    {
+      "rule": "D-E010",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Per-outcome forge-identity.css linked: missing link to forge-identity.css",
+      "checkId": "link-identity-css"
+    },
+    {
+      "rule": "D-E010",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Enriched product CSS linked: missing link to forge-enriched-product.css",
+      "checkId": "link-enriched-product"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Google Fonts loaded for display typography: matched 0, need ≥1",
+      "checkId": "google-fonts"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Domain signature element in DOM: matched 0, need ≥1",
+      "checkId": "signature-element"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "color-scheme meta for dark/light surfaces: matched 0, need ≥1",
+      "checkId": "color-scheme-meta"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "KPI row or product hero: matched 0, need ≥1",
+      "checkId": "kpi-or-hero"
+    },
+    {
+      "rule": "D-E012",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Layout shell body class: matched 0, need ≥1",
+      "checkId": "app-shell"
+    },
+    {
+      "rule": "D-E011",
+      "severity": "MUST",
+      "file": "app/styles.css",
+      "message": "App styles.css depth (≥80 lines): found 0 non-empty lines, need ≥80",
+      "checkId": "min-app-css"
+    },
+    {
+      "rule": "D-E015",
+      "severity": "MUST",
+      "file": "index.html",
+      "message": "Missing signature class forge-signature--ticker-strip from enriched design contract"
+    }
+  ],
+  "should": [
+    {
+      "rule": "D-R010",
+      "severity": "SHOULD",
+      "file": "index.html",
+      "line": 0,
+      "message": "Recommend linking published/_shared/forge-design-system.css",
+      "principle": "System components"
+    }
+  ],
+  "audit": []
+}

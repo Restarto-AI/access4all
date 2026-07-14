@@ -1,0 +1,26 @@
+{
+  "seLayerCompleted": true,
+  "seState": "SE_FAILED",
+  "requiresSourceCode": true,
+  "scopeSource": "se-scope.json",
+  "filesScanned": 15,
+  "linesScanned": 1353,
+  "mustViolations": 7,
+  "shouldViolations": 3,
+  "gates": {
+    "deliveryAllowed": false,
+    "publicationAllowed": false,
+    "certifiedClaimAllowed": false,
+    "commitAllowed": false
+  },
+  "generatedAt": "2026-07-14T11:33:05.554Z",
+  "failureReasons": [
+    "app/api/costs/route.ts:40 SE-R005 — Nesting depth 6 exceeds limit 5",
+    "app/costs/page.tsx:118 SE-R005 — Nesting depth 6 exceeds limit 5",
+    "app/costs/page.tsx:123 SE-R005 — Nesting depth 8 exceeds limit 5",
+    "app/costs/page.tsx:132 SE-R005 — Nesting depth 8 exceeds limit 5",
+    "components/PropertyCard.tsx:34 SE-R005 — Nesting depth 6 exceeds limit 5",
+    "components/SearchSection.tsx:156 SE-R005 — Nesting depth 7 exceeds limit 5",
+    "lib/monad.ts:7 SE-R006 — Function \"getRecordCount\" spans 130 lines (limit 80)"
+  ]
+}

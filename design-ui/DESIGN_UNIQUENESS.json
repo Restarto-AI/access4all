@@ -1,0 +1,174 @@
+{
+  "slug": "accesslink",
+  "fingerprint": {
+    "slug": "accesslink",
+    "layoutShellId": "data-table-command",
+    "fontPairId": "dm-sans-jetbrains",
+    "themeId": "prism",
+    "signatureElement": "ticker-strip",
+    "accentHue": 258,
+    "productPattern": "OPERATIONS_DASHBOARD",
+    "hash": "c327285c13a15f31"
+  },
+  "nearestNeighbors": [
+    {
+      "slug": "ml-experiment-tracker",
+      "distance": 0
+    },
+    {
+      "slug": "starship-build-engineering",
+      "distance": 0
+    },
+    {
+      "slug": "bozeman-cre-market-report",
+      "distance": 1
+    },
+    {
+      "slug": "business-card-scanner",
+      "distance": 1
+    },
+    {
+      "slug": "cheapest-us-banks-for-sale",
+      "distance": 1
+    }
+  ],
+  "portfolioPass": false,
+  "collisionsInvolvingSlug": [
+    {
+      "slugA": "accesslink",
+      "slugB": "ml-experiment-tracker",
+      "hash": "c327285c13a15f31"
+    }
+  ],
+  "nearDuplicatesInvolvingSlug": [
+    {
+      "slugA": "accesslink",
+      "slugB": "agriculture-crop-planner",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "astar-rust-pathfinder",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "bozeman-cre-market-report",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "business-card-scanner",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "cheapest-us-banks-for-sale",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "employee-onboarding-portal",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "fleet-charge-opt-baseline",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "fleet-charge-opt-synesthesia",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "forge-proof-layer",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "forge-rust-cli",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "gridbay-fleet-charge",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "grouppix",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "lilly-made",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "live-event-photobooth",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "oaas-platform",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "open-late-restaurants",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "portfolio-tracker",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "records-retention-desk",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "salesforce-agentforce-ai-demo",
+      "distance": 2,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "sparse-local-outreach",
+      "distance": 1,
+      "minRequired": 3
+    },
+    {
+      "slugA": "accesslink",
+      "slugB": "starship-build-engineering",
+      "distance": 0,
+      "minRequired": 3
+    }
+  ],
+  "auditedAt": "2026-07-14T11:33:06.117Z",
+  "blockOnFailure": true,
+  "gateEnabled": false
+}

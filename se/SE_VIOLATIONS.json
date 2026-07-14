@@ -1,0 +1,89 @@
+{
+  "must": [
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "app/api/costs/route.ts",
+      "line": 40,
+      "message": "Nesting depth 6 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "app/costs/page.tsx",
+      "line": 118,
+      "message": "Nesting depth 6 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "app/costs/page.tsx",
+      "line": 123,
+      "message": "Nesting depth 8 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "app/costs/page.tsx",
+      "line": 132,
+      "message": "Nesting depth 8 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "components/PropertyCard.tsx",
+      "line": 34,
+      "message": "Nesting depth 6 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R005",
+      "severity": "MUST",
+      "file": "components/SearchSection.tsx",
+      "line": 156,
+      "message": "Nesting depth 7 exceeds limit 5",
+      "principle": "Torvalds / readability"
+    },
+    {
+      "rule": "SE-R006",
+      "severity": "MUST",
+      "file": "lib/monad.ts",
+      "line": 7,
+      "message": "Function \"getRecordCount\" spans 130 lines (limit 80)",
+      "principle": "Ritchie / Thompson modularity"
+    }
+  ],
+  "should": [
+    {
+      "rule": "SE-R010",
+      "severity": "SHOULD",
+      "file": "app/api/verify/route.ts",
+      "line": 40,
+      "message": "TODO/FIXME/HACK without reference — track debt explicitly.",
+      "principle": "Knuth / named constants",
+      "snippet": "// TODO: Log to Monad here when wallet is connected"
+    },
+    {
+      "rule": "SE-R011",
+      "severity": "SHOULD",
+      "file": "components/PropertyCard.tsx",
+      "line": 5,
+      "message": "Explicit any in TypeScript — prefer typed interfaces.",
+      "principle": "Hejlsberg / type safety",
+      "snippet": "export function PropertyCard({ listing }: { listing: any }) {"
+    },
+    {
+      "rule": "SE-R011",
+      "severity": "SHOULD",
+      "file": "lib/monad.ts",
+      "line": 84,
+      "message": "Explicit any in TypeScript — prefer typed interfaces.",
+      "principle": "Hejlsberg / type safety",
+      "snippet": "async getRecord(recordId: string): Promise<any> {"
+    }
+  ]
+}

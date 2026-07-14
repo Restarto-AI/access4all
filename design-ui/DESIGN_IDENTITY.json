@@ -1,0 +1,41 @@
+{
+  "slug": "accesslink",
+  "customerDesignProvided": false,
+  "productName": "AccessLink",
+  "domainKeywords": [
+    "accessible travel",
+    "wheelchair accessible",
+    "hotels",
+    "Airbnb",
+    "accessibility",
+    "verified listings",
+    "community data"
+  ],
+  "vertical": "travel",
+  "referenceExemplars": [
+    "Stripe (trust & clarity)",
+    "Airbnb (property listings)",
+    "Apple Health (accessibility-first design)"
+  ],
+  "identity": {
+    "productPattern": "OPERATIONS_DASHBOARD",
+    "layoutShellId": "data-table-command",
+    "navigationModel": "SIDEBAR_PLUS_TOPBAR",
+    "density": "COMPACT",
+    "personality": "ENTERPRISE",
+    "themeId": "prism",
+    "fontPairId": "dm-sans-jetbrains",
+    "heroPattern": "kpi-row",
+    "surfaceMode": "dark",
+    "motionProfile": "data-snappy",
+    "accentSeed": "accesslink",
+    "signatureElement": "ticker-strip",
+    "accentHue": 258,
+    "accentCss": "hsl(258 62% 55%)",
+    "gradientAngle": 111
+  },
+  "signatureClass": "forge-signature--ticker-strip",
+  "identityLocked": false,
+  "generatedAt": "2026-07-14T11:33:05.806Z",
+  "generator": "forge-design-identity.mjs"
+}

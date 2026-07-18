@@ -1,17 +1,17 @@
 # Design Rubric — AccessLink
 
-**Average:** 1/5 (min 3.5) — **FAIL**
+**Average:** 1.86/5 (min 3.5) — **FAIL**
 
 Reference exemplars: Stripe (trust & clarity), Airbnb (property listings), Apple Health (accessibility-first design)
 
 | Criterion | Score | Evidence |
 |-----------|-------|----------|
 | visual hierarchy | 0/5 | No automated signals |
-| typographic rhythm | 0/5 | No automated signals |
+| typographic rhythm | 2/5 | Google Fonts loaded |
 | spacing/grid | 0/5 | No automated signals |
-| color-system coherence | 2/5 | Per-outcome identity accent |
+| color-system coherence | 4/5 | Theme declared; Theme CSS linked; Per-outcome identity accent |
 | motion/micro-interaction | 0/5 | No automated signals |
-| consistency | 0/5 | No automated signals |
+| consistency | 2/5 | Shared token + system CSS |
 | brand fit | 5/5 | Product name "AccessLink" in UI; Domain keywords in copy; No template bleed / dev copy |
 
 ## Objective floors (run separately for CEILING_MET)

@@ -2,10 +2,10 @@
   "version": "1.0.0",
   "engine": "forge-design-rubric-v1",
   "slug": "C:\\forge-os\\delivery-package\\accesslink",
-  "scoredAt": "2026-07-14T11:33:06.205Z",
+  "scoredAt": "2026-07-14T18:57:29.916Z",
   "scoringMethod": "automated-proxy",
   "disclaimer": "Scores derived from measurable HTML/CSS signals (structure, tokens, motion). Full CEILING_MET requires screenshot side-by-sides vs reference exemplars + Lighthouse/axe floors.",
-  "averageScore": 1,
+  "averageScore": 1.86,
   "minAverageRequired": 3.5,
   "pass": false,
   "gateEnabled": true,
@@ -17,16 +17,16 @@
       "score": 0,
       "max": 5,
       "evidence": "No automated signals",
-      "evidenceArtifact": "index.html"
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "typographic-rhythm",
       "name": "typographic rhythm",
       "description": "Display + body font pairing, rem/clamp scale, consistent heading levels.",
-      "score": 0,
+      "score": 2,
       "max": 5,
-      "evidence": "No automated signals",
-      "evidenceArtifact": "index.html"
+      "evidence": "Google Fonts loaded",
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "spacing-grid",
@@ -35,16 +35,16 @@
       "score": 0,
       "max": 5,
       "evidence": "No automated signals",
-      "evidenceArtifact": "index.html"
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "color-coherence",
       "name": "color-system coherence",
       "description": "Theme + identity accent applied consistently; not default browser gray.",
-      "score": 2,
+      "score": 4,
       "max": 5,
-      "evidence": "Per-outcome identity accent",
-      "evidenceArtifact": "index.html"
+      "evidence": "Theme declared; Theme CSS linked; Per-outcome identity accent",
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "motion-micro",
@@ -53,16 +53,16 @@
       "score": 0,
       "max": 5,
       "evidence": "No automated signals",
-      "evidenceArtifact": "index.html"
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "consistency",
       "name": "consistency",
       "description": "Shared Forge design layers linked; shell matches identity manifest.",
-      "score": 0,
+      "score": 2,
       "max": 5,
-      "evidence": "No automated signals",
-      "evidenceArtifact": "index.html"
+      "evidence": "Shared token + system CSS",
+      "evidenceArtifact": "app/index.html"
     },
     {
       "id": "brand-fit",
@@ -71,7 +71,7 @@
       "score": 5,
       "max": 5,
       "evidence": "Product name \"AccessLink\" in UI; Domain keywords in copy; No template bleed / dev copy",
-      "evidenceArtifact": "index.html"
+      "evidenceArtifact": "app/index.html"
     }
   ],
   "referenceExemplars": [

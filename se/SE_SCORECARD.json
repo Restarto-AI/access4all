@@ -1,9 +1,9 @@
 {
   "state": "SE_FAILED",
   "mustViolations": 7,
-  "shouldViolations": 3,
-  "filesScanned": 15,
-  "linesScanned": 1353,
+  "shouldViolations": 2,
+  "filesScanned": 25,
+  "linesScanned": 1766,
   "rulesApplied": 12,
   "engineers": [
     "Dennis Ritchie",

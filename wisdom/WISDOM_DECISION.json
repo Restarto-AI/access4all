@@ -3,7 +3,7 @@
   "wisdomState": "WISDOM_FAILED",
   "scopeSource": "default (delivery outcome)",
   "legacyExempt": false,
-  "filesScanned": 17,
+  "filesScanned": 29,
   "checksRun": 11,
   "mustFailed": 3,
   "approvedDeferrals": [],
@@ -13,5 +13,5 @@
     "certifiedClaimAllowed": false,
     "commitAllowed": false
   },
-  "generatedAt": "2026-07-14T11:33:09.523Z"
+  "generatedAt": "2026-07-14T18:57:36.645Z"
 }

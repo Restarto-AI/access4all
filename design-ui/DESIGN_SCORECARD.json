@@ -1,11 +1,11 @@
 {
   "state": "DESIGN_FAILED",
-  "mustViolations": 24,
-  "shouldViolations": 1,
+  "mustViolations": 15,
+  "shouldViolations": 0,
   "auditViolations": 0,
   "identityAuditState": "IDENTITY_AUDIT_GAPS",
-  "htmlEntriesScanned": 1,
-  "cssFilesScanned": 6,
+  "htmlEntriesScanned": 2,
+  "cssFilesScanned": 15,
   "rulesApplied": 22,
   "referenceExemplars": [
     {

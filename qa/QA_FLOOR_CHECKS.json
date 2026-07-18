@@ -7,7 +7,7 @@
     "pass": true,
     "deferred": false,
     "skipped": false,
-    "detail": "Entry HTML: index.html",
+    "detail": "Entry HTML: app\\index.html",
     "source": "structural"
   },
   {

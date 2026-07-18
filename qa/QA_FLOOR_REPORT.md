@@ -1,6 +1,6 @@
 # Forge QA Floor Report
 
-Generated: 2026-07-14T11:33:09.338Z
+Generated: 2026-07-14T18:57:36.413Z
 Scope: default
 Subdomain: TRAVEL
 Accounts required: false
@@ -10,7 +10,7 @@ Legacy exempt: false
 
 ## Verdict: PASS
 
-- **V-QA-STATIC-ENTRY** [WEB_APP_STATIC] — PASS — Entry HTML: index.html
+- **V-QA-STATIC-ENTRY** [WEB_APP_STATIC] — PASS — Entry HTML: app\index.html
 - **V-QA-STATIC-RESPONSIVE** [WEB_APP_STATIC] — PASS — Responsive CSS present
 
 Registry: `config/settings/qa-floors.json`.

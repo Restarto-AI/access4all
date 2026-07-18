@@ -1,7 +1,8 @@
 {
   "slug": "accesslink",
+  "publicSlug": "access4all",
   "customerDesignProvided": false,
-  "productName": "AccessLink",
+  "productName": "Access4All",
   "domainKeywords": [
     "accessible travel",
     "wheelchair accessible",
@@ -18,24 +19,24 @@
     "Apple Health (accessibility-first design)"
   ],
   "identity": {
-    "productPattern": "OPERATIONS_DASHBOARD",
-    "layoutShellId": "data-table-command",
-    "navigationModel": "SIDEBAR_PLUS_TOPBAR",
-    "density": "COMPACT",
-    "personality": "ENTERPRISE",
-    "themeId": "prism",
-    "fontPairId": "dm-sans-jetbrains",
-    "heroPattern": "kpi-row",
-    "surfaceMode": "dark",
-    "motionProfile": "data-snappy",
-    "accentSeed": "accesslink",
-    "signatureElement": "ticker-strip",
-    "accentHue": 258,
-    "accentCss": "hsl(258 62% 55%)",
-    "gradientAngle": 111
+    "productPattern": "CONSUMER_PWA",
+    "layoutShellId": "marketing-cinematic",
+    "navigationModel": "TOP_NAV",
+    "density": "COMFORTABLE",
+    "personality": "WARM_TRUST",
+    "themeId": "daylight",
+    "fontPairId": "fraunces-source-sans",
+    "heroPattern": "cinematic-fullbleed",
+    "surfaceMode": "light",
+    "motionProfile": "gentle",
+    "accentSeed": "access4all",
+    "signatureElement": "brand-wordmark",
+    "accentHue": 174,
+    "accentCss": "hsl(174 72% 28%)",
+    "gradientAngle": 168
   },
-  "signatureClass": "forge-signature--ticker-strip",
-  "identityLocked": false,
-  "generatedAt": "2026-07-14T11:33:05.806Z",
-  "generator": "forge-design-identity.mjs"
+  "signatureClass": "forge-signature--brand-wordmark",
+  "identityLocked": true,
+  "generatedAt": "2026-07-16T13:30:00.000Z",
+  "generator": "access4all-wow-sprint"
 }

@@ -3,33 +3,33 @@
     {
       "rule": "SE-R005",
       "severity": "MUST",
-      "file": "app/api/costs/route.ts",
-      "line": 40,
+      "file": "app/src/App.tsx",
+      "line": 32,
       "message": "Nesting depth 6 exceeds limit 5",
       "principle": "Torvalds / readability"
     },
     {
       "rule": "SE-R005",
       "severity": "MUST",
-      "file": "app/costs/page.tsx",
-      "line": 118,
+      "file": "app/src/App.tsx",
+      "line": 36,
       "message": "Nesting depth 6 exceeds limit 5",
       "principle": "Torvalds / readability"
     },
     {
       "rule": "SE-R005",
       "severity": "MUST",
-      "file": "app/costs/page.tsx",
-      "line": 123,
-      "message": "Nesting depth 8 exceeds limit 5",
+      "file": "app/src/pages/CostsPage.tsx",
+      "line": 148,
+      "message": "Nesting depth 7 exceeds limit 5",
       "principle": "Torvalds / readability"
     },
     {
       "rule": "SE-R005",
       "severity": "MUST",
-      "file": "app/costs/page.tsx",
-      "line": 132,
-      "message": "Nesting depth 8 exceeds limit 5",
+      "file": "app/src/pages/SearchPage.tsx",
+      "line": 86,
+      "message": "Nesting depth 7 exceeds limit 5",
       "principle": "Torvalds / readability"
     },
     {
@@ -58,15 +58,6 @@
     }
   ],
   "should": [
-    {
-      "rule": "SE-R010",
-      "severity": "SHOULD",
-      "file": "app/api/verify/route.ts",
-      "line": 40,
-      "message": "TODO/FIXME/HACK without reference — track debt explicitly.",
-      "principle": "Knuth / named constants",
-      "snippet": "// TODO: Log to Monad here when wallet is connected"
-    },
     {
       "rule": "SE-R011",
       "severity": "SHOULD",

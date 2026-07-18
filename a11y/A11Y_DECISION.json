@@ -3,10 +3,10 @@
   "a11yState": "A11Y_VERIFIED",
   "mustFailed": 0,
   "failureReasons": [],
-  "violationCount": 2,
-  "passCount": 7,
+  "violationCount": 0,
+  "passCount": 34,
   "incompleteCount": 0,
-  "entry": "C:/forge-os/delivery-package/accesslink/index.html",
+  "entry": "C:/forge-os/delivery-package/accesslink/app/dist/index.html",
   "engine": "axe-core+playwright",
   "wcagLevel": "AA",
   "gates": {
@@ -15,6 +15,6 @@
     "certifiedClaimAllowed": true,
     "commitAllowed": true
   },
-  "generatedAt": "2026-07-14T11:33:09.212Z",
+  "generatedAt": "2026-07-14T18:57:36.299Z",
   "mcpHint": "Interactive repair: enable Playwright + accessibility-scanner MCP (see docs/ELITE_MCP.md)"
 }

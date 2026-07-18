@@ -1,9 +1,9 @@
 # Forge Wisdom Verification Report
 
-Generated: 2026-07-14T11:33:09.523Z
+Generated: 2026-07-14T18:57:36.645Z
 Scope: default (delivery outcome)
 Legacy exempt: false
-Files scanned: 17
+Files scanned: 29
 
 ## Verdict: FAIL
 
